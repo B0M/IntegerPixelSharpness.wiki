@@ -1,0 +1,1 @@
+If the image has half or partial pixels, this program will not work and the result would look really ugly.
